@@ -1,0 +1,21 @@
+[project]
+name = "evony"
+version = "0.1.0"
+description = "evony automation"
+readme = "README.md"
+authors = [
+    { name = "Lucas", email = "brawllucas15@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=12.3.0",
+    "pyautogui>=0.9.54",
+    "pydirectinput>=1.0.4",
+]
+
+[project.scripts]
+evony = "evony:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
