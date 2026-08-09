@@ -1,18 +1,14 @@
 import pyautogui as pg
 import time
 import random
-import pydirectinput
+import pydirectinput as pdi
 from pathlib import Path
-
-def ctrl_a():
-    pydirectinput.keyDown('ctrl')
-    pydirectinput.press('a')
-    pydirectinput.keyUp('ctrl')
-
 def apagar_cordenadas():
-    ctrl_a()
+    pdi.keyDown('ctrl')
+    pdi.press('a')
+    pdi.keyUp('ctrl')
     time.sleep(0.2)
-    pydirectinput.press('backspace')
+    pdi.press('backspace')
 
 HERE = Path(__file__).resolve().parent
 IMAGES_DIR = HERE / "images"
@@ -78,7 +74,7 @@ def main():
             num_x = random.randint(100, 1000)
             num_y = random.randint(100, 1000)
             # Escreve numero random no X
-            pydirectinput.write(str(num_x))
+            pdi.write(str(num_x))
 
             pg.click(1798, 984)
             time.sleep(0.2)
@@ -86,7 +82,7 @@ def main():
             pg.click(1111, 576)
             apagar_cordenadas()
             # Faz a mesma coisa para Y
-            pydirectinput.write(str(num_y))
+            pdi.write(str(num_y))
 
             pg.click(1798, 984)
             time.sleep(0.2)

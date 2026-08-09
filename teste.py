@@ -19,6 +19,7 @@ def main():
         pg.moveTo(pos)
         #tempo pra carregar e esperar
         time.sleep(3)
+        #COISA FEIA HORRIVEL
         for i in range(13):
             if pg.locateOnScreen(bixos[i], confidence=0.7):
                 pg.click(pg.locateOnScreen(bixos[i], confidence=0.7))
@@ -31,6 +32,7 @@ def main():
             time.sleep(0.2)
             pg.click(797,979)
             #apaga as cordenadas que ta
+            #PORQUE ISSO NÂO É UMA FUNÇÂO? OQUE EU TAVA FAZENDO A DOIS MESES ATRAS?????????????????????
             pydirectinput.keyDown('ctrl')
             pydirectinput.keyDown('a')
             pydirectinput.keyUp('ctrl')
@@ -47,6 +49,7 @@ def main():
             time.sleep(0.2)
             pg.click(1111,576)
             #faz a mesma coisa pra y
+            #.................................................................................
             pydirectinput.keyDown('ctrl')
             pydirectinput.keyDown('a')
             pydirectinput.keyUp('ctrl')
