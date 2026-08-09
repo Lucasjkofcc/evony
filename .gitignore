@@ -1,6 +1,11 @@
 .venv/
 venv/
+
 __pycache__/
 *.pyc
+
 dist/
 build/
+
+teste.py
+teste2.py
